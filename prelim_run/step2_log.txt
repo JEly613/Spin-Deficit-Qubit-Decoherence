@@ -1,0 +1,14 @@
+
+=== NV- in diamond ===
+  [typical_point_dipole] n_bath_spins=499  T2=550 us  (0.3s)
+  [nn13C_point_dipole] n_bath_spins=500  T2=42 us  (0.1s)
+  [nn13C_with_contact] contact term injected on 1 nuclei (A_iso=37.5 MHz on NN 13C)
+  [nn13C_with_contact] n_bath_spins=500  T2=550 us  (0.1s)
+
+=== V_Si in 3C-SiC (effective S=1/2) ===
+  [typical_point_dipole] n_bath_spins=761  T2=1468 us  (0.2s)
+  [nn13C_point_dipole] n_bath_spins=762  T2=1056 us  (0.2s)
+  [nn13C_with_contact] contact term injected on 1 nuclei (A_iso=11.5 MHz on NN 13C)
+  [nn13C_with_contact] n_bath_spins=762  T2=1467 us  (0.2s)
+
+Wrote step2 results

@@ -1,0 +1,60 @@
+@misc{onizhuk2025decoherencesolidstatespinqubits,
+      title={Decoherence of solid-state spin qubits: a computational perspective}, 
+      author={Mykyta Onizhuk and Giulia Galli},
+      year={2025},
+      eprint={2405.18535},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={https://arxiv.org/abs/2405.18535}, 
+}
+
+@misc{onizhuk2021pyccepythonpackagecluster,
+      title={PyCCE: A Python Package for Cluster Correlation Expansion Simulations of Spin Qubit Dynamic}, 
+      author={Mykyta Onizhuk and Giulia Galli},
+      year={2021},
+      eprint={2107.05843},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={https://arxiv.org/abs/2107.05843}, 
+}
+
+@article{Kanai_2022,
+   title={Generalized scaling of spin qubit coherence in over 12,000 host materials},
+   volume={119},
+   ISSN={1091-6490},
+   url={http://dx.doi.org/10.1073/pnas.2121808119},
+   DOI={10.1073/pnas.2121808119},
+   number={15},
+   journal={Proceedings of the National Academy of Sciences},
+   publisher={National Academy of Sciences},
+   author={Kanai, Shun and Heremans, F. Joseph and Seo, Hosung and Wolfowicz, Gary and Anderson, Christopher P. and Sullivan, Sean E. and Onizhuk, Mykyta and Galli, Giulia and Awschalom, David D. and Ohno, Hideo},
+   year={2022},
+   month=Apr }
+
+@article{Toriyama_2025,
+   title={Strategies to search for two-dimensional materials with long spin qubit coherence time},
+   volume={9},
+   ISSN={2397-7132},
+   url={http://dx.doi.org/10.1038/s41699-025-00623-8},
+   DOI={10.1038/s41699-025-00623-8},
+   number={1},
+   journal={npj 2D Materials and Applications},
+   publisher={Springer Science and Business Media LLC},
+   author={Toriyama, Michael Y. and Zhan, Jiawei and Kanai, Shun and Galli, Giulia},
+   year={2025},
+   month=Nov }
+
+@article{Seo_2024,
+   title={First-principles computational methods for quantum defects in two-dimensional materials: A perspective},
+   volume={125},
+   ISSN={1077-3118},
+   url={http://dx.doi.org/10.1063/5.0230736},
+   DOI={10.1063/5.0230736},
+   number={14},
+   journal={Applied Physics Letters},
+   publisher={AIP Publishing},
+   author={Seo, Hosung and Ivády, Viktor and Ping, Yuan},
+   year={2024},
+   month=Sept }
+
+

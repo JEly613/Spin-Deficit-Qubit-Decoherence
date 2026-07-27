@@ -1,0 +1,46 @@
+Loading SlaKoNet pretrained model ...
+safetensors not found beside /Users/jely6/.cache/atomgptlab/slakonet/slakonet_v1/slakonet_v1.pt; falling back to .pt
+Loading cached model from /Users/jely6/.cache/atomgptlab/slakonet/slakonet_v1/slakonet_v1.pt
+✅ Compact model loaded from: /Users/jely6/.cache/atomgptlab/slakonet/slakonet_v1/slakonet_v1.pt
+   Restored r_spline for 5625 pairs
+Total time: 15.46s
+model loaded in 15.7s
+[diamond_pristine] N=216 Norb=864 nelec=864 VBM=-3.903 CBM=1.306 gap=5.208 eV (1.7s)
+[NV_diamond] N=215 Norb=860 nelec=861 VBM=-3.860 CBM=-3.260 gap=0.600 eV (1.7s)
+[sic_pristine] N=216 Norb=1404 nelec=864 VBM=-5.786 CBM=-2.994 gap=2.792 eV (3.4s)
+[VSi_3C-SiC] N=215 Norb=1395 nelec=860 VBM=-5.604 CBM=-5.597 gap=0.006 eV (3.1s)
+
+== NV center in diamond: host gap -3.90..1.31 eV, defect HOMO/LUMO index 429/430
+  state  430  E= -3.260 eV  IPR=0.1644  occ=0.0
+  state  431  E= -3.260 eV  IPR=0.1644  occ=0.0
+  spin-density states used: [430, 431]
+    atom elem    q_tot      q_s  A_iso(MHz)
+     198    C   0.1895   0.0099       37.48
+      66    C   0.1895   0.0099       37.48
+     164    C   0.1895   0.0099       37.48
+      68    C   0.0151   0.0006        2.16
+     194    C   0.0151   0.0006        2.16
+     196    C   0.0151   0.0006        2.16
+     162    C   0.0151   0.0006        2.16
+      70    C   0.0151   0.0006        2.16
+     166    C   0.0151   0.0006        2.16
+     160    C   0.0148   0.0006        2.11
+
+== Si vacancy in 3C-SiC: host gap -5.79..-2.99 eV, defect HOMO/LUMO index 429/430
+  state  429  E= -5.604 eV  IPR=0.1315  occ=2.0
+  state  430  E= -5.597 eV  IPR=0.0985  occ=0.0
+  state  431  E= -5.594 eV  IPR=0.0816  occ=0.0
+  spin-density states used: [429, 430]
+    atom elem    q_tot      q_s  A_iso(MHz)
+       0    C   0.1791   0.0049       18.46
+      66    C   0.1433   0.0039       14.54
+     164    C   0.0872   0.0023        8.58
+     198    C   0.0475   0.0012        4.36
+      68    C   0.0211   0.0004        1.69
+      70    C   0.0187   0.0004        1.55
+       6    C   0.0199   0.0004        1.55
+       4    C   0.0193   0.0004        1.49
+       2    C   0.0200   0.0004        1.47
+      64    C   0.0206   0.0004        1.43
+
+Wrote step1_results.json
